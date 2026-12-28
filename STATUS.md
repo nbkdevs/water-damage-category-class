@@ -24,3 +24,6 @@
 
 ## Newly live
 - **Peerlist** — https://peerlist.io/nbkdevs/project/water-damage-category--class-calculator — Live -> https://waterdamagelakestevens.com/
+
+## Skipped
+- **Chrome Web Store theme** — Skipped. Skipped; Chrome themes are not relevant enough
