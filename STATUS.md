@@ -16,3 +16,6 @@
 - **deps.dev** — https://deps.dev/npm/water-damage-category-class/1.0.0 -> https://waterdamagelakestevens.com/
 - **ecosyste.ms** — https://packages.ecosyste.ms/registries/npmjs.org/packages/water-damage-category-class -> https://waterdamagelakestevens.com/
 - **Context7** — Skipped. Repo-based Context7 pages drop the site link; needs llms.txt on the site.
+
+## Pending Review
+- **Firefox Add-ons** — https://addons.mozilla.org/en-US/firefox/addon/crawl-space-moisture-dew-point/ — Pending Review. Homepage and support set to site homepage.
