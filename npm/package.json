@@ -1,0 +1,30 @@
+{
+  "name": "water-damage-category-class",
+  "version": "1.0.0",
+  "description": "Classify water damage into IICRC S500-style Category (1-3) and Evaporation Class (1-4) with DIY-vs-pro guidance.",
+  "main": "src/index.js",
+  "bin": {
+    "water-damage-category-class": "bin/cli.js"
+  },
+  "scripts": {
+    "test": "node --test test/classifier.test.js"
+  },
+  "keywords": [
+    "water-damage",
+    "iicrc",
+    "category",
+    "loss-class",
+    "flood",
+    "restoration"
+  ],
+  "author": "Water Damage Restoration Lake Stevens",
+  "license": "MIT",
+  "homepage": "https://waterdamagelakestevens.com/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nbkdevs/water-damage-category-class.git"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
