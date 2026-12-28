@@ -7,3 +7,9 @@ __pycache__/
 *.egg-info/
 build/
 .venv/
+
+*.gem
+*.vsix
+*.zip
+*.apk
+target/
