@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Water Damage Category &amp; Class Calculator</title>
+<link rel="stylesheet" href="style.css">
+<style>:root{--accent:#1d4ed8;--accent-soft:#e8eefc;--ink:#14213d}</style>
+</head>
+<body>
+<header class="top"><div class="logo">CC</div><div><h1>Water Damage Category &amp; Class Calculator</h1><div class="sub">Contamination category · evaporation class · PPE · next steps</div></div></header>
+<main>
+  <section class="card">
+    <h2>What happened?</h2>
+    <p class="hint">Answer from what you can see. Category describes how contaminated the water is; class describes how much material is wet.</p>
+    <div class="grid2">
+      <label class="field full">Where did the water come from?
+        <select id="src">
+          <option value="supply_line" selected>Broken supply line or clean overflow</option>
+          <option value="rain_roof_clean">Rain through a roof leak (clean)</option>
+          <option value="appliance_drain">Washing machine / dishwasher drain</option>
+          <option value="sump_overflow">Sump pump overflow</option>
+          <option value="toilet_urine">Toilet overflow (urine only)</option>
+          <option value="lake_creek_rain">Lake, creek or storm flooding</option>
+          <option value="sewage_backup">Sewage backup or toilet overflow with waste</option>
+          <option value="groundwater_seepage">Groundwater seepage</option>
+        </select>
+      </label>
+      <label class="field">Hours water has been standing<input id="hrs" type="number" value="10" min="0" step="1"></label>
+      <label class="field">Share of floor area that is wet (%)<input id="pct" type="number" value="35" min="0" max="100"></label>
+      <label class="field">How high water wicked up walls (inches)<input id="wick" type="number" value="8" min="0" step="1"></label>
+    </div>
+    <h3 class="sec">Dense materials that soaked up water</h3>
+    <div class="checks">
+      <label class="check"><input type="checkbox" class="bm" value="hardwood"> Hardwood floors</label>
+      <label class="check"><input type="checkbox" class="bm" value="subfloor"> Subfloor</label>
+      <label class="check"><input type="checkbox" class="bm" value="plaster"> Plaster</label>
+      <label class="check"><input type="checkbox" class="bm" value="concrete"> Concrete</label>
+      <label class="check"><input type="checkbox" class="bm" value="masonry"> Masonry / stone</label>
+      <label class="check"><input type="checkbox" class="bm" value="crawlspace_soil"> Crawl space soil</label>
+    </div>
+  </section>
+  <section class="card" id="results" aria-live="polite"></section>
+</main>
+<footer>Homeowner resources: <a href="https://waterdamagelakestevens.com/">water damage restoration Lake Stevens</a>. General classification guidance only; not a substitute for an on-site professional inspection.</footer>
+<script src="calc.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

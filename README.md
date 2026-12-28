@@ -6,6 +6,10 @@ For local emergency extraction and monitored drying, visit [water damage restora
 
 > **Disclaimer:** General educational classification estimates based on IICRC S500-style definitions and EPA 24–48 hour mold guidance. Not a substitute for an on-site professional inspection. Makes no health or insurance coverage guarantees.
 
+## Try it in your browser
+
+Open `web/index.html` in any browser. No install and no sign-up; everything runs locally. Answer a few questions about the water source, standing time, wet area, wicking height and soaked dense materials to get the contamination category, evaporation class, PPE and next steps. It uses the same calculation logic as the npm and PyPI packages (`web/calc.js`).
+
 ## Packages & Mirrors
 
 - **npm:** `water-damage-category-class`
