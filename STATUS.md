@@ -4,3 +4,15 @@
 - Live (8): npm, PyPI, crates.io, pub.dev, RubyGems, Docker Hub, Hugging Face Space, ClawHub
 - Rate-limited: GitHub (5 repos; still blocked by the secondary rate limit on retry at 4:37 PM PKT)
 - Browser Kits: prepared locally; see the site's browser-kits INDEX.md
+
+## Auto-mirrors (site link verified)
+- **docs.rs** — https://docs.rs/crate/flood_extraction_calc/latest -> https://waterdamagelakestevens.com/service/flood-cleanup/
+- **Safety DB** — https://getsafety.com/packages/pypi/water-damage-category-class -> https://waterdamagelakestevens.com/
+- **UNPKG** — https://app.unpkg.com/water-damage-category-class@1.0.0 -> https://waterdamagelakestevens.com/
+- **jsDelivr** — https://www.jsdelivr.com/package/npm/water-damage-category-class -> https://waterdamagelakestevens.com/
+- **npm.io** — https://npm.io/package/water-damage-category-class -> https://waterdamagelakestevens.com/
+- **npmx.dev** — https://npmx.dev/package/water-damage-category-class -> https://waterdamagelakestevens.com/
+- **PkgStats** — https://pkgstats.com/pkg:water-damage-category-class -> https://waterdamagelakestevens.com/
+- **deps.dev** — https://deps.dev/npm/water-damage-category-class/1.0.0 -> https://waterdamagelakestevens.com/
+- **ecosyste.ms** — not logged: the package page does not show the site link.
+- **Context7** — Skipped. Repo-based Context7 pages drop the site link; needs llms.txt on the site.
