@@ -14,5 +14,5 @@
 - **npmx.dev** — https://npmx.dev/package/water-damage-category-class -> https://waterdamagelakestevens.com/
 - **PkgStats** — https://pkgstats.com/pkg:water-damage-category-class -> https://waterdamagelakestevens.com/
 - **deps.dev** — https://deps.dev/npm/water-damage-category-class/1.0.0 -> https://waterdamagelakestevens.com/
-- **ecosyste.ms** — not logged: the package page does not show the site link.
+- **ecosyste.ms** — https://packages.ecosyste.ms/registries/npmjs.org/packages/water-damage-category-class -> https://waterdamagelakestevens.com/
 - **Context7** — Skipped. Repo-based Context7 pages drop the site link; needs llms.txt on the site.
