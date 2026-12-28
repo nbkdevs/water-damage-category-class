@@ -19,3 +19,7 @@
 
 ## Pending Review
 - **Firefox Add-ons** — https://addons.mozilla.org/en-US/firefox/addon/crawl-space-moisture-dew-point/ — Pending Review. Homepage and support set to site homepage.
+- **Product Hunt** — https://www.producthunt.com/products/water-damage-category-class-calculator — Pending Review. Scheduled for Dec 30, 2026 at 1:01 PM PKT.
+
+## Newly live
+- **Peerlist** — https://peerlist.io/nbkdevs/project/water-damage-category--class-calculator — Live -> https://waterdamagelakestevens.com/
