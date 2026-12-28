@@ -18,6 +18,7 @@
 - **Context7** — Skipped. Repo-based Context7 pages drop the site link; needs llms.txt on the site.
 
 ## Pending Review
+- **Amazon Appstore** — Crawlspace Humidity Guide — Pending Review (no ASIN yet); website https://waterdamagelakestevens.com/, privacy /privacy/
 - **Firefox Add-ons** — https://addons.mozilla.org/en-US/firefox/addon/crawl-space-moisture-dew-point/ — Pending Review. Homepage and support set to site homepage.
 - **Product Hunt** — https://www.producthunt.com/products/water-damage-category-class-calculator — Pending Review. Scheduled for Dec 30, 2026 at 1:01 PM PKT.
 - **Edge Add-ons** — https://microsoftedge.microsoft.com/addons/detail/hfnhgdkbpjephecoaigfkabjclgoagkp — Pending Review. Privacy link to /privacy/; public URL works after approval
