@@ -2,7 +2,7 @@
 
 - Tracking Sheet: https://docs.google.com/spreadsheets/d/1DsH7vpIm1p-p3Qp-G8hDRWhbz3zoA07Vz2Gc6Osbvzo/edit
 - Live (8): npm, PyPI, crates.io, pub.dev, RubyGems, Docker Hub, Hugging Face Space, ClawHub
-- Rate-limited: GitHub (5 repos; still blocked by the secondary rate limit on retry at 4:37 PM PKT)
+- GitHub: https://github.com/nbkdevs/water-damage-category-class and https://github.com/nbkdevs/crawlspace-moisture-checker are live since Dec 29, 2026. Remaining (3): flood-extraction-calculator, pipe-freeze-risk, sewage-cleanup-assistant.
 - Browser Kits: prepared locally; see the site's browser-kits INDEX.md
 
 ## Auto-mirrors (site link verified)
@@ -24,6 +24,8 @@
 - **Edge Add-ons** — https://microsoftedge.microsoft.com/addons/detail/hfnhgdkbpjephecoaigfkabjclgoagkp — Pending Review. Privacy link to /privacy/; public URL works after approval
 
 ## Newly live
+- **GitHub** — https://github.com/nbkdevs/water-damage-category-class — Live -> https://waterdamagelakestevens.com/
+- **GitHub** — https://github.com/nbkdevs/crawlspace-moisture-checker — Live -> https://waterdamagelakestevens.com/
 - **Peerlist** — https://peerlist.io/nbkdevs/project/water-damage-category--class-calculator — Live -> https://waterdamagelakestevens.com/
 
 ## Skipped
