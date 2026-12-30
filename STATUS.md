@@ -30,6 +30,12 @@
 - **Peerlist** — https://peerlist.io/nbkdevs/project/water-damage-category--class-calculator — Live -> https://waterdamagelakestevens.com/
 - **GitHub** — https://github.com/nbkdevs/flood-extraction-calculator — Live -> https://waterdamagelakestevens.com/service/flood-cleanup/
 - **GitHub** — https://github.com/nbkdevs/pipe-freeze-risk — Live (tag v1.0.0) -> https://waterdamagelakestevens.com/service/burst-pipe-cleanup/
+- **VS Code Marketplace** — https://marketplace.visualstudio.com/items?itemName=nbkdevs.flood-extraction-calculator — Live -> https://waterdamagelakestevens.com/service/flood-cleanup/
+- **SourceForge** — https://sourceforge.net/projects/pipe-freeze-risk/ — Live -> https://waterdamagelakestevens.com/service/burst-pipe-cleanup/
+- **GitLab** — https://gitlab.com/nbkdevs/water-damage-category-class — Live -> https://waterdamagelakestevens.com/
+- **Bitbucket** — https://bitbucket.org/nbkdevs/crawlspace-moisture-checker — Live -> https://waterdamagelakestevens.com/
+- **Codeberg** — https://codeberg.org/nbkdevs/flood-extraction-calculator — Live -> https://waterdamagelakestevens.com/service/flood-cleanup/
+- **Packagist** — https://packagist.org/packages/lakestevenswater/pipe-freeze-risk — Live -> https://waterdamagelakestevens.com/service/burst-pipe-cleanup/
 
 ## Skipped
 - **Chrome Web Store theme** — Skipped. Skipped; Chrome themes are not relevant enough
